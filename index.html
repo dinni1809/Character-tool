@@ -1,0 +1,51 @@
+        <!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Text Tool</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Text Tool</h1>
+
+      <textarea
+        id="inputText"
+        placeholder="Type or paste text here"
+        rows="6"
+      ></textarea>
+
+      <div class="preview-block">
+        <strong>Live preview:</strong>
+        <div id="livePreview" class="preview"></div>
+      </div>
+
+      <div class="controls">
+        <button id="btnLength">Length</button>
+        <button id="btnUpper">Uppercase</button>
+        <button id="btnLower">Lowercase</button>
+      </div>
+
+      <div class="group">
+        <label
+          >Slice start: <input id="sliceStart" type="number" value="0" min="0"
+        /></label>
+        <label
+          >End: <input id="sliceEnd" type="number" placeholder="optional"
+        /></label>
+        <button id="btnSlice">Slice</button>
+      </div>
+
+      <div class="group">
+        <label>Replace from: <input id="replaceFrom" type="text" /></label>
+        <label>To: <input id="replaceTo" type="text" /></label>
+        <button id="btnReplace">Replace</button>
+      </div>
+
+      <div id="result" class="result">Result appears here</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
